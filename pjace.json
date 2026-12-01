@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "pjace-x-2127429595117084877",
+      "date": "2026-11-30",
+      "url": "https://x.com/PJaccetturo/status/2127429595117084877",
+      "category": "workflow",
+      "access": "public",
+      "titleEn": "Six lessons from an AI film: rough cut first",
+      "titleZh": "PJ Ace 的六条 AI 电影复盘：先剪故事，再精修",
+      "summaryEn": "The 17-minute breakdown shows why the first cut only needs to communicate the story. Screen it before spending more credits on performances that might be cut. The $35,000 Seedance spend is the creator’s estimate.",
+      "summaryZh": "17 分钟制作复盘。第一版先让团队看懂故事，把成片剪出来再判断哪些表演值得重做。3.5 万美元的 Seedance 开支为作者自述。",
+      "tags": [
+        "Seedance",
+        "Editing",
+        "Budget"
+      ],
+      "resources": [
+        {
+          "labelZh": "作者的 GenCinema 项目站",
+          "labelEn": "Creator’s GenCinema project",
+          "url": "https://gencinema.ai/"
+        }
+      ],
+      "skills": [],
+      "imageUrl": "assets/dec01/pj.webp",
+      "imageAltZh": "PJ Ace 的六条 AI 电影复盘：先剪故事，再精修",
+      "imageAltEn": "Six lessons from an AI film: rough cut first"
+    },
+    {
       "id": "pjace-x-2123785938186711183",
       "titleEn": "Nexus: Prison Break, Part II · Anamorphic cinematography skill",
       "titleZh": "《Nexus：越狱》第二部｜变形宽银幕镜头技能",
@@ -1311,8 +1338,8 @@
   ],
   "creatorUrl": "https://pjace.beehiiv.com/",
   "coverage": {
-    "en": "Includes all 19 publicly listed Beehiiv issues, 21 additional workflows from @PJaccetturo on X, and 16 original-thread links on existing entries. Only substantiated tutorials and production breakdowns are indexed. Some X posts may require sign-in; public creator sources and archives were used where needed. This is not a complete archive of the X account. No full posts or Skill files are mirrored.",
-    "zh": "保留 Beehiiv 公开归档的 19 篇文章；新增从 @PJaccetturo 的 X 找到的 21 篇不同实操教程或制作拆解，并给已有文章补了 16 个原帖入口。只收已核对的案例与工作流。部分 X 原帖在未登录时可能受限，故另以公开可读的作者内容或存档核验；并非 X 全账号的完整索引。不转载全文或镜像 Skill 文件。"
+    "en": "The original Beehiiv archive, verified X creator workflows and replay links, plus the November 30 AI film production retrospective. This is an index, not a mirror of posts or Skills.",
+    "zh": "保留 Beehiiv 归档、已核实的 X 工作流和回放链接，新加 11 月 30 日的 AI 电影制作复盘。不转载全文或 Skill 文件。"
   },
   "resources": [
     {

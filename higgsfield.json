@@ -1,6 +1,191 @@
 {
   "entries": [
     {
+      "id": "aI3GJhX8rQs",
+      "date": "2026-11-30",
+      "url": "https://www.youtube.com/watch?v=aI3GJhX8rQs",
+      "category": "workflow",
+      "access": "public",
+      "titleEn": "Claude Fable 5.2: motion graphics in four formats",
+      "titleZh": "Claude Fable 5.2 动效实战：从二维解说到三维产品广告",
+      "summaryEn": "Compare a coded 2D explainer, a podcast Reel, a 3D product ad and a brand launch film. The video reviews early cuts, design frames and revisions.",
+      "summaryZh": "同一个工作流做二维解说、播客 Reel、三维产品广告和品牌发布片。重点看哪些镜头先搭设计稿，哪些地方交给 Claude 迭代。",
+      "tags": [
+        "Claude Code",
+        "Fable 5.2",
+        "Motion graphics"
+      ],
+      "resources": [
+        {
+          "labelZh": "作者提示词、SVG 和 3D 文件入口",
+          "labelEn": "Creator prompts, SVG and 3D files",
+          "url": "https://higgsfield.ai/s/claude-motion-fable-5-2-higgsfieldai-KVdEEx"
+        }
+      ],
+      "skills": [],
+      "imageUrl": "https://i.ytimg.com/vi/aI3GJhX8rQs/mqdefault.jpg",
+      "imageAltZh": "Claude Fable 5.2 动效实战：从二维解说到三维产品广告",
+      "imageAltEn": "Claude Fable 5.2: motion graphics in four formats",
+      "imageFallback": "assets/dec01/aI3GJhX8rQs.svg"
+    },
+    {
+      "id": "higgs-soul-runway-20261130",
+      "date": "2026-11-30",
+      "url": "https://higgsfield.ai/blog/higgsfield-soul-id-vs-runway-references",
+      "category": "workflow",
+      "access": "public",
+      "titleEn": "Soul ID vs Runway References: character continuity",
+      "titleZh": "角色一致性：Higgsfield Soul ID 和 Runway References 怎么选",
+      "summaryEn": "Compare training a reusable identity with building approved stills from references. Use the same character and change just one variable per test. This is Higgsfield’s comparison, not an independent benchmark.",
+      "summaryZh": "对比「先训练长期复用的身份」和「先用参考图出定稿静帧」两种方法。测试同一角色时，每次只换一个变量，比如光线或机位。这是 Higgsfield 自己的比较。",
+      "tags": [
+        "Soul ID",
+        "Runway",
+        "Character consistency"
+      ],
+      "resources": [],
+      "skills": [],
+      "imageUrl": "https://cdn.sanity.io/images/s479xw3z/production/c36976d202b2ba1022b22916fd67cce99f87f271-1920x1080.png?w=720",
+      "imageAltZh": "角色一致性：Higgsfield Soul ID 和 Runway References 怎么选",
+      "imageAltEn": "Soul ID vs Runway References: character continuity",
+      "imageFallback": "assets/dec01/soul.svg"
+    },
+    {
+      "id": "higgs-seed-audio-1-5",
+      "date": "2026-11-30",
+      "url": "https://higgsfield.ai/creator-hub/changelog",
+      "category": "audio",
+      "access": "public",
+      "titleEn": "Seed Audio 1.5: sound design from a picture cut",
+      "titleZh": "Seed Audio 1.5：给已有剪辑生成分轨声音",
+      "summaryEn": "Use an existing video as input, time dialogue against the cut, and export speech, music, ambience and effects as separate tracks for mixing. Based on the official release notes.",
+      "summaryZh": "把已剪好的视频作为输入，按时间点对齐对白，再分轨导出对白、音乐、环境声和音效，留到后期混音。这条来自官方更新日志。",
+      "tags": [
+        "Seed Audio 1.5",
+        "Sound design",
+        "Stems"
+      ],
+      "resources": [],
+      "skills": [],
+      "imageUrl": "assets/dec01/seed.svg",
+      "imageKind": "illustration",
+      "imageAltZh": "教程主题示意：Seed Audio 1.5：给已有剪辑生成分轨声音",
+      "imageAltEn": "Editorial illustration: Seed Audio 1.5: sound design from a picture cut"
+    },
+    {
+      "id": "GrFez9F0TF4",
+      "date": "2026-11-27",
+      "url": "https://www.youtube.com/watch?v=GrFez9F0TF4",
+      "category": "workflow",
+      "access": "public",
+      "titleEn": "Animated Shorts with Claude Code: three visual approaches",
+      "titleZh": "Claude Code 动画短片：同一思路试三种视觉做法",
+      "summaryEn": "Compare 2D figures in a 3D world, 8-bit animation drawn with code, and full 3D. The tutorial starts from a short script and shows where the author connects MCP and adds the Skill.",
+      "summaryZh": "用同一类短脚本尝试 3D 场景里的二维人物、代码生成的 8-bit 动画和全三维三种做法，附 MCP 和 Skill 接入环节。",
+      "tags": [
+        "Claude Code",
+        "Higgsfield MCP",
+        "Animation"
+      ],
+      "resources": [
+        {
+          "labelZh": "作者的提示词和 Claude Skills",
+          "labelEn": "Creator prompts and Claude Skills",
+          "url": "https://higgsfield.ai/s/faceless-shorts-higgsfieldai-IYvYnx"
+        }
+      ],
+      "skills": [
+        {
+          "label": "Animated Shorts · Claude Skill",
+          "url": "https://higgsfield.ai/s/faceless-shorts-higgsfieldai-IYvYnx",
+          "summaryEn": "Author’s resource page from the original video description.",
+          "summaryZh": "原视频说明中列出的作者技能资源页。"
+        }
+      ],
+      "imageUrl": "https://i.ytimg.com/vi/GrFez9F0TF4/mqdefault.jpg",
+      "imageAltZh": "Claude Code 动画短片：同一思路试三种视觉做法",
+      "imageAltEn": "Animated Shorts with Claude Code: three visual approaches",
+      "imageFallback": "assets/dec01/GrFez9F0TF4.svg"
+    },
+    {
+      "id": "higgs-magi2-prompt-guide",
+      "date": "2026-11-26",
+      "url": "https://higgsfield.ai/blog/magi-2-prompt-guide-10-prompts-and-settings-that-work",
+      "category": "video",
+      "access": "public",
+      "titleEn": "MAGI-2 prompt guide: ten examples and settings",
+      "titleZh": "MAGI-2 提示词指南：10 个例子和参数",
+      "summaryEn": "A reference for structuring the subject, timing, framing and sound of a shot, with examples to test before a longer render.",
+      "summaryZh": "按主体、动作时间、构图和声音拆解提示词。适合先拿一条短镜头测试，再决定要不要生成长镜头。",
+      "tags": [
+        "MAGI-2",
+        "Prompting",
+        "Sound"
+      ],
+      "resources": [],
+      "skills": [],
+      "imageUrl": "https://cdn.sanity.io/images/s479xw3z/production/3c79973e3bef25f53811f4329fff692915430e41-2295x1299.png?w=720",
+      "imageAltZh": "MAGI-2 提示词指南：10 个例子和参数",
+      "imageAltEn": "MAGI-2 prompt guide: ten examples and settings",
+      "imageFallback": "assets/dec01/magi.svg"
+    },
+    {
+      "id": "S5fMIf3RQ2U",
+      "date": "2026-11-25",
+      "url": "https://www.youtube.com/watch?v=S5fMIf3RQ2U",
+      "category": "video",
+      "access": "public",
+      "titleEn": "MAGI-2 hands-on: from Blender previs to a cinematic shot",
+      "titleZh": "MAGI-2 实测：从 Blender 预演到电影镜头",
+      "summaryEn": "Jump to 07:07 for the Blender previs example; the same demo also compares reference-driven animation, product ads and longer takes.",
+      "summaryZh": "07:07 可以直接看如何把 Blender 预演变成成片镜头。前面还有参考驱动动画、产品广告和长运镜的测试。",
+      "tags": [
+        "MAGI-2",
+        "Blender",
+        "Previs"
+      ],
+      "resources": [
+        {
+          "labelZh": "官方模型操作指南",
+          "labelEn": "Official model guide",
+          "url": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-magi-2"
+        }
+      ],
+      "skills": [],
+      "imageUrl": "https://i.ytimg.com/vi/S5fMIf3RQ2U/mqdefault.jpg",
+      "imageAltZh": "MAGI-2 实测：从 Blender 预演到电影镜头",
+      "imageAltEn": "MAGI-2 hands-on: from Blender previs to a cinematic shot",
+      "imageFallback": "assets/dec01/S5fMIf3RQ2U.svg"
+    },
+    {
+      "id": "mu_8D93Dkik",
+      "date": "2026-11-24",
+      "url": "https://www.youtube.com/watch?v=mu_8D93Dkik",
+      "category": "workflow",
+      "access": "public",
+      "titleEn": "Below the Surface: how to avoid generic AI animation",
+      "titleZh": "《Below the Surface》幕后：手绘修正、配音与表演",
+      "summaryEn": "Follow one scene through character design, hand paint-over, animating with Seedance and replacing provisional dialogue with directed ElevenLabs performances.",
+      "summaryZh": "顺着一场戏看怎么用 SOUL 出角色、人工修画、用 Seedance 生成，再用 ElevenLabs 替换临时对白，逐镜细调表演。",
+      "tags": [
+        "Seedance 2.5",
+        "ElevenLabs",
+        "Paint-over"
+      ],
+      "resources": [
+        {
+          "labelZh": "作者的提示词和资产入口",
+          "labelEn": "Creator prompts and assets",
+          "url": "https://higgsfield.ai/s/below-the-surface-higgsfieldai-yDmoQW"
+        }
+      ],
+      "skills": [],
+      "imageUrl": "https://i.ytimg.com/vi/mu_8D93Dkik/mqdefault.jpg",
+      "imageAltZh": "《Below the Surface》幕后：手绘修正、配音与表演",
+      "imageAltEn": "Below the Surface: how to avoid generic AI animation",
+      "imageFallback": "assets/dec01/mu_8D93Dkik.svg"
+    },
+    {
       "id": "oqtXc0yI1S8",
       "titleEn": "I Surprised Iman Gadzhi With A $20,000 Luxury AD For His Brand",
       "titleZh": "72 小时制作 AI 时装广告：为 Iman Gadzhi 打造奢侈品牌短片",
@@ -2283,7 +2468,7 @@
   ],
   "creatorUrl": "https://www.youtube.com/@HiggsfieldAI/videos",
   "coverage": {
-    "en": "65 channel uploads, from the 72-hour fashion ad to Hell Grind Episode 1, inclusive. The original indexed collection identifies 52 distinct Skill files across 34 videos (57 video–Skill associations). Dates follow the YouTube Pacific date; Shanghai dates are retained when different. Public refers to the video, not unrestricted file access. Official project, tutorial and creator download links are distinguished; where only a resource page is known, it is not labelled a direct download. This site does not host the Skill files.",
-    "zh": "从 72 小时时装广告到《Hell Grind》第 1 集，含首尾共 65 条频道视频。原索引在 34 条视频里整理出 52 份不同 Skill（按视频关联共 57 次）。发布日期沿用 YouTube 太平洋日期，上海跨日时另记。公开状态指视频，不代表无条件获取文件。区分官方工程、教程和作者下载链接；只有作者资料页的，不标为文件直链。本站不重新上传 Skill 文件。"
+    "en": "65 channel uploads, from the 72-hour fashion ad to Hell Grind Episode 1, inclusive. The original indexed collection identifies 52 distinct Skill files across 34 videos (57 video–Skill associations). Dates follow the YouTube Pacific date; Shanghai dates are retained when different. Public refers to the video, not unrestricted file access. Official project, tutorial and creator download links are distinguished; where only a resource page is known, it is not labelled a direct download. This site does not host the Skill files. December 1 update: seven newer official tutorials or workflow notes from November 24–30, including four YouTube uploads.",
+    "zh": "从 72 小时时装广告到《Hell Grind》第 1 集，含首尾共 65 条频道视频。原索引在 34 条视频里整理出 52 份不同 Skill（按视频关联共 57 次）。发布日期沿用 YouTube 太平洋日期，上海跨日时另记。公开状态指视频，不代表无条件获取文件。区分官方工程、教程和作者下载链接；只有作者资料页的，不标为文件直链。本站不重新上传 Skill 文件。 12 月 1 日更新：补入 11 月 24–30 日的 7 条官方教程或工作流资料，其中 4 条来自官方 YouTube。"
   }
 }

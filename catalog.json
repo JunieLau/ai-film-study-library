@@ -2,12 +2,67 @@
   "creator": "Tyler Bernabe / JBoogxCreative",
   "creatorUrl": "https://www.patreon.com/cw/jboogxcreative",
   "coverage": {
-    "en": "112 distinct public sitemap rows (66 in 2026 and 46 in 2025), June 1, 2025 through November 15, 2026. All 112 official post URLs recovered; 72 post pages returned results from the reader; 40 were listed links but not independently openable in the public reader. A page resolving does not mean its lesson or file is public. The Posts and Collections index pages rendered navigation only; two collection landing pages and three additional public short companion posts were verified separately and excluded from the 112-post count. No login, private attachment copying or downloads.",
-    "zh": "收录公开网站地图的 112 条不同帖子（2026 年 66 条，2025 年 46 条），跨度 2025 年 6 月 1 日至 2026 年 11 月 15 日。已取得全部官方原帖链接；72 个页面可读取公开页面，另 40 个仅有目录链接。页面可打开不等于授课内容或附件公开。Posts 和 Collections 索引只显示公开导航；另查到两张合集页面及三条公开短导览，均不加进 112 条目录统计。没有登录、复制会员附件或下载会员文件。",
+    "en": "112 distinct public sitemap rows (66 in 2026 and 46 in 2025), June 1, 2025 through November 15, 2026. All 112 official post URLs recovered; 72 post pages returned results from the reader; 40 were listed links but not independently openable in the public reader. A page resolving does not mean its lesson or file is public. The Posts and Collections index pages rendered navigation only; two collection landing pages and three additional public short companion posts were verified separately and excluded from the 112-post count. No login, private attachment copying or downloads. December 1 update: now 114 index entries, with the November 27 cohort announcement and November 23 Suno workflow. Members-only material remains on Patreon.",
+    "zh": "收录公开网站地图的 112 条不同帖子（2026 年 66 条，2025 年 46 条），跨度 2025 年 6 月 1 日至 2026 年 11 月 15 日。已取得全部官方原帖链接；72 个页面可读取公开页面，另 40 个仅有目录链接。页面可打开不等于授课内容或附件公开。Posts 和 Collections 索引只显示公开导航；另查到两张合集页面及三条公开短导览，均不加进 112 条目录统计。没有登录、复制会员附件或下载会员文件。 12 月 1 日更新：现有 114 条目录，补入 11 月 27 日白金班通知及 11 月 23 日 Suno 工作流。会员内容仍留在 Patreon。",
     "coverEn": "Original cover thumbnails are provided only where the creator published them openly and the media could be verified. Source: the linked creator post. Member files are not copied.",
     "coverZh": "仅显示已确认由作者公开发布、且确实可读取的原帖封面缩略图。图片来源为卡片对应的作者原帖；未复制会员文件。"
   },
   "entries": [
+    {
+      "id": "176565713",
+      "date": "2026-11-27",
+      "url": "https://www.patreon.com/jboogxcreative/posts/november-cohort-176565713",
+      "category": "cohort",
+      "access": "member",
+      "titleEn": "November Platinum Cohort: project feedback and new techniques",
+      "titleZh": "11 月白金班：项目反馈与新技巧",
+      "summaryEn": "Creator announcement for the November 30 live meetup. The public preview mentions project feedback and recent techniques; this entry does not claim there is a replay.",
+      "summaryZh": "作者发布的 11 月 30 日白金班通知。公开预览提到项目反馈和近期技巧；未确认有回放。",
+      "tags": [
+        "Platinum",
+        "Live session"
+      ],
+      "resources": [],
+      "skills": [],
+      "imageUrl": "assets/dec01/patreon-cohort.svg",
+      "imageKind": "illustration",
+      "imageAltZh": "教程主题示意：11 月白金班：项目反馈与新技巧",
+      "imageAltEn": "Editorial illustration: November Platinum Cohort: project feedback and new techniques"
+    },
+    {
+      "id": "176120465",
+      "date": "2026-11-23",
+      "url": "https://www.patreon.com/jboogxcreative/posts/suno-prompter-v2-176120465",
+      "category": "audio",
+      "access": "member",
+      "titleEn": "Suno Prompter V2 for Suno v6",
+      "titleZh": "Suno Prompter V2：适配 Suno v6",
+      "summaryEn": "The public preview describes separating settings, style, exclusions and lyrics rather than putting everything into one prompt. The ZIP and installation details stay on Patreon.",
+      "summaryZh": "公开预览介绍了把参数、风格、排除项和歌词分开组织的方式。ZIP 和安装说明请到 Patreon 原帖获取。",
+      "tags": [
+        "Suno",
+        "Prompting",
+        "Skill"
+      ],
+      "resources": [],
+      "skills": [
+        {
+          "id": "suno-v2-nov",
+          "label": "Suno Prompter V2",
+          "url": "https://www.patreon.com/jboogxcreative/posts/suno-prompter-v2-176120465",
+          "sourceUrl": "https://www.patreon.com/jboogxcreative/posts/suno-prompter-v2-176120465",
+          "summaryEn": "Suno v6 prompting Skill; the ZIP is available via the original member post.",
+          "summaryZh": "面向 Suno v6 的提示词技能；ZIP 请按会员权限从原帖获取。",
+          "access": "member",
+          "tier": "Gold+",
+          "addedAt": "2026-11-23"
+        }
+      ],
+      "imageUrl": "assets/dec01/suno.svg",
+      "imageKind": "illustration",
+      "imageAltZh": "教程主题示意：Suno Prompter V2：适配 Suno v6",
+      "imageAltEn": "Editorial illustration: Suno Prompter V2 for Suno v6"
+    },
     {
       "id": "175353535",
       "titleEn": "🧠 JBX PREVIZ + UPDATED SCREEN TEST SKILL 🧠",
