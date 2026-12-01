@@ -85,6 +85,17 @@
           "access": "member",
           "base": false,
           "addedAt": "2026-11-15"
+        },
+        {
+          "id": "nov-screen-test",
+          "label": "Updated Screen Test",
+          "summaryZh": "新版 Screen Test 用于生成角色和场景参考。安装包需在 Patreon 按会员权限获取。",
+          "summaryEn": "The updated Screen Test develops cast and scene reference material. Get the package from Patreon subject to membership.",
+          "url": "https://www.patreon.com/jboogxcreative/posts/jbx-previz-test-175353535",
+          "sourceUrl": "https://www.patreon.com/jboogxcreative/posts/jbx-previz-test-175353535",
+          "access": "member",
+          "tier": "Gold+",
+          "addedAt": "2026-11-15"
         }
       ],
       "postPageOpened": true,
@@ -2476,14 +2487,17 @@
     },
     {
       "id": "base-13",
-      "label": "Suno Prompter",
-      "summaryEn": "Formats musical style prompts and lyrics.",
-      "summaryZh": "编写音乐风格提示和整理歌词格式。",
-      "url": "https://www.patreon.com/jboogxcreative/posts/suno-prompter-v2-161550945",
-      "sourceUrl": "https://www.patreon.com/jboogxcreative/posts/welcome-to-start-171530040",
+      "label": "Suno Prompter V2",
+      "summaryEn": "Suno v6 prompting Skill; the ZIP is available via the original member post.",
+      "summaryZh": "面向 Suno v6 的提示词技能；ZIP 请按会员权限从原帖获取。",
+      "url": "https://www.patreon.com/jboogxcreative/posts/suno-prompter-v2-176120465",
+      "sourceUrl": "https://www.patreon.com/jboogxcreative/posts/suno-prompter-v2-176120465",
       "access": "member",
       "tier": "Gold+",
-      "base": true
+      "base": true,
+      "addedAt": "2026-11-23",
+      "originalUrl": "https://www.patreon.com/jboogxcreative/posts/suno-prompter-v2-161550945",
+      "updateUrl": "https://www.patreon.com/jboogxcreative/posts/suno-prompter-v2-176120465"
     },
     {
       "id": "base-14",

@@ -89,6 +89,11 @@
       ],
       "resources": [
         {
+          "labelZh": "作者的完整图文版",
+          "labelEn": "Author’s full written tutorial",
+          "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-make-viral-faceless-shorts-using-claude-code"
+        },
+        {
           "labelZh": "作者的提示词和 Claude Skills",
           "labelEn": "Creator prompts and Claude Skills",
           "url": "https://higgsfield.ai/s/faceless-shorts-higgsfieldai-IYvYnx"
@@ -96,10 +101,19 @@
       ],
       "skills": [
         {
-          "label": "Animated Shorts · Claude Skill",
-          "url": "https://higgsfield.ai/s/faceless-shorts-higgsfieldai-IYvYnx",
-          "summaryEn": "Author’s resource page from the original video description.",
-          "summaryZh": "原视频说明中列出的作者技能资源页。"
+          "id": "faceless-scriptwriter",
+          "label": "faceless-shorts-scriptwriter.skill",
+          "summaryZh": "从主题发展成可配音的短片脚本。跳转作者教程，不是独立下载。",
+          "summaryEn": "Develop an idea into a narratable short script. Opens the author’s tutorial, not a direct file.",
+          "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-make-viral-faceless-shorts-using-claude-code"
+        },
+        {
+          "id": "higgsfield-viral-shorts",
+          "label": "Higgsfield Viral Shorts",
+          "summaryZh": "制作动画 Shorts 的作者工作流，附已核实的 .md 文件。",
+          "summaryEn": "Creator workflow for animated Shorts, with the verified .md file.",
+          "url": "https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-make-viral-faceless-shorts-using-claude-code",
+          "fileUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3DiY2MbHSIvzM3FG2DOgC6Cf2MM/71c01284-d883-484d-a21f-592f5740c740.md"
         }
       ],
       "imageUrl": "https://i.ytimg.com/vi/GrFez9F0TF4/mqdefault.jpg",
@@ -992,6 +1006,115 @@
       ],
       "dateShanghai": "2026-09-24",
       "imageUrl": "https://i.ytimg.com/vi/reFzEtCG_m8/mqdefault.jpg"
+    },
+    {
+      "id": "higgsfield-production-skills",
+      "date": "2026-09-23",
+      "url": "https://higgsfield.ai/mcp/bundles/production-skills?tab=claude",
+      "titleEn": "Higgsfield Production Skills Bundle: 11 editable workflows",
+      "titleZh": "Higgsfield 官方 Production Skills Bundle：11 个可编辑工作流",
+      "summaryEn": "Official MCP preset index for Blender, Adobe tools, TouchDesigner and Resolve. The links open the official workflow pages: they are not claimed to be standalone Skill downloads.",
+      "summaryZh": "官方 MCP 预设索引，覆盖 Blender、Adobe 软件、TouchDesigner 和 Resolve。各入口打开对应工作流，不把它们标成独立下载包。",
+      "category": "workflow",
+      "access": "public",
+      "tags": [
+        "Higgsfield MCP",
+        "Blender",
+        "Post-production"
+      ],
+      "imageUrl": "https://i.ytimg.com/vi/Vr_KyUr5iOQ/mqdefault.jpg",
+      "imageFallback": "assets/dec01/soul.svg",
+      "skills": [
+        {
+          "id": "destruction-studio",
+          "label": "Destruction Studio",
+          "summaryZh": "在 Blender 中制作可编辑破碎和扬尘。",
+          "summaryEn": "Build editable debris and dust simulations in Blender.",
+          "url": "https://higgsfield.ai/mcp/destruction-studio?tab=claude"
+        },
+        {
+          "id": "exploded-view",
+          "label": "Exploded View",
+          "summaryZh": "为产品拆解和部件组装设计动效。",
+          "summaryEn": "Animate separated product parts and assembly.",
+          "url": "https://higgsfield.ai/mcp/exploded-view?tab=claude"
+        },
+        {
+          "id": "scene-builder",
+          "label": "Scene Builder",
+          "summaryZh": "在 Blender 中搭可编辑的角色、道具与环境。",
+          "summaryEn": "Stage editable Blender environments, characters and props.",
+          "url": "https://higgsfield.ai/mcp/scene-builder?tab=claude"
+        },
+        {
+          "id": "cartoon-shaders",
+          "label": "Cartoon Shaders",
+          "summaryZh": "制作能够继续调整的卡通材质和描边。",
+          "summaryEn": "Build editable toon materials and outlines.",
+          "url": "https://higgsfield.ai/mcp/cartoon-shaders?tab=claude"
+        },
+        {
+          "id": "project-sorter",
+          "label": "Project Sorter",
+          "summaryZh": "在 Premiere Pro 整理素材和同步声音。",
+          "summaryEn": "Organize footage and sync sound in Premiere Pro.",
+          "url": "https://higgsfield.ai/mcp/project-sorter?tab=claude"
+        },
+        {
+          "id": "shot-composer",
+          "label": "Shot Composer",
+          "summaryZh": "在 After Effects 做分层合成和镜头匹配。",
+          "summaryEn": "Compose editable, matched shots in After Effects.",
+          "url": "https://higgsfield.ai/mcp/shot-composer?tab=claude"
+        },
+        {
+          "id": "shot-cleanup",
+          "label": "Shot Cleanup",
+          "summaryZh": "在 After Effects 去除画面杂物并保留运动。",
+          "summaryEn": "Clean shots in After Effects while preserving motion.",
+          "url": "https://higgsfield.ai/mcp/shot-cleanup?tab=claude"
+        },
+        {
+          "id": "vectorize",
+          "label": "Vectorize",
+          "summaryZh": "把位图转为可编辑的 Illustrator 路径。",
+          "summaryEn": "Turn raster artwork into editable Illustrator paths.",
+          "url": "https://higgsfield.ai/mcp/vectorize?tab=claude"
+        },
+        {
+          "id": "image-fixer",
+          "label": "Image Fixer",
+          "summaryZh": "用 Photoshop 修纹理或移除局部杂物。",
+          "summaryEn": "Retouch textures or remove items in Photoshop.",
+          "url": "https://higgsfield.ai/mcp/image-fixer?tab=claude"
+        },
+        {
+          "id": "use-touchdesigner",
+          "label": "TouchDesigner Workflow",
+          "summaryZh": "在 TouchDesigner 搭视觉效果并预览。",
+          "summaryEn": "Build and preview visual effects in TouchDesigner.",
+          "url": "https://higgsfield.ai/mcp/use-touchdesigner?tab=claude"
+        },
+        {
+          "id": "color-grading",
+          "label": "Color Grading",
+          "summaryZh": "在 DaVinci Resolve Studio 用可编辑节点调色。",
+          "summaryEn": "Grade shots with editable nodes in DaVinci Resolve Studio.",
+          "url": "https://higgsfield.ai/mcp/color-grading?tab=claude"
+        }
+      ],
+      "resources": [
+        {
+          "labelZh": "Higgsfield 官方开源 Skills 仓库",
+          "labelEn": "Higgsfield’s official open-source Skills repository",
+          "url": "https://github.com/higgsfield-ai/skills"
+        },
+        {
+          "labelZh": "官方安装及更新说明",
+          "labelEn": "Official installation and update guide",
+          "url": "https://github.com/higgsfield-ai/skills/blob/main/INSTALL.md"
+        }
+      ]
     },
     {
       "id": "W3-RIZ-Ps64",

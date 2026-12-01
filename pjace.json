@@ -22,10 +22,44 @@
           "url": "https://gencinema.ai/"
         }
       ],
-      "skills": [],
+      "skills": [
+        {
+          "id": "pj-nexus-budget",
+          "label": "Nexus / Claude Skill document",
+          "summaryZh": "团队发布的 Claude 技能文档；入口已核实。这是 Google Docs，不是 ZIP 直链。",
+          "summaryEn": "Verified team Claude Skill in Google Docs, not a direct ZIP download.",
+          "url": "https://docs.google.com/document/d/1VDCVpfQCDHGQNz18qLSdRQ6MSVNw9OeQm9ccgP0lNqM/edit?usp=sharing",
+          "access": "public"
+        }
+      ],
       "imageUrl": "assets/dec01/pj.webp",
       "imageAltZh": "PJ Ace 的六条 AI 电影复盘：先剪故事，再精修",
       "imageAltEn": "Six lessons from an AI film: rough cut first"
+    },
+    {
+      "id": "pjace-x-2126685044114903217",
+      "date": "2026-11-28",
+      "url": "https://x.com/PJaccetturo/status/2126685044114903217",
+      "titleEn": "Nexus finale: Seedance performance cheat sheet",
+      "titleZh": "《Nexus》结局：Seedance 角色表演速查",
+      "summaryEn": "The finale breakdown focuses on performance that feels alive. Review the original post and the linked public excerpt before adapting the method to your cast.",
+      "summaryZh": "这份结局拆解重点不是画质，是怎么让 AI 角色的表演不僵。可对照作者原帖和公开拆解，再决定怎么应用到自己的角色。",
+      "category": "workflow",
+      "access": "public",
+      "tags": [
+        "Nexus",
+        "Seedance",
+        "Performance"
+      ],
+      "imageUrl": "assets/pjace/2121611611286716750.svg",
+      "imageKind": "illustration",
+      "resources": [
+        {
+          "labelZh": "公开拆解与来源",
+          "labelEn": "Public breakdown and sources",
+          "url": "https://opendrama.ai/create/wiki/ai-actor-performance-cheat-sheet-seedance-nexus-episode"
+        }
+      ]
     },
     {
       "id": "pjace-x-2123785938186711183",
